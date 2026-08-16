@@ -1,0 +1,30 @@
+[project]
+name = "cv-project"
+version = "0.1.0"
+description = "OpenCV + YOLOv8 video processing pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "imutils>=0.5.4",
+    "matplotlib>=3.10.8",
+    "mediapipe>=0.10.33",
+    "numpy>=2.4.4",
+    "opencv-python>=4.13.0.92",
+    "paddleocr[all]>=3.4.0",
+    "paddlepaddle>=3.3.1",
+    "pandas>=3.0.2",
+    "pillow>=12.2.0",
+    "pytesseract>=0.3.13",
+    "roboflow>=1.3.1",
+    "ultralytics>=8.4.34",
+    "speechrecognition>=3.10",
+    "pyaudio>=0.2.14",
+]
+
+
+
+[tool.uv]
+package = false
+override-dependencies = [
+    "opencv-python-headless; sys_platform == 'never'",
+    "opencv-contrib-python; sys_platform == 'never'",
+]
